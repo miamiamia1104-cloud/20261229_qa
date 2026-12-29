@@ -1,0 +1,6 @@
+streamlit==1.69.0
+sentence-transformers==6.3.0
+torch==2.16.0
+numpy==2.6.0
+httpx==0.28.1
+python-dotenv==1.2.5
